@@ -20,7 +20,7 @@ The analysis is based on high-frequency CAN bus telemetry acquired via the `Fast
 
 Comparative multi-channel telemetry isolating speed traces, throttle modulation, braking initiation points, and the cumulative time delta (millisecond precision).
 
-![Qualifying Telemetry](abu_dhabi_2021_qualifying_telemetry.png)
+![Qualifying Telemetry](./abu_dhabi_2021_qualifying_telemetry.png)
 
 * **Telemetry Analysis Note:** The Q3 delta trace evaluates Sectors 1, 2, and 3. Cross-reference this plot with micro-sector timing loop validation (see the `mercedes_f1_telemetry.ipynb` notebook) to verify interpolated data precision.
 
@@ -30,7 +30,7 @@ Comparative multi-channel telemetry isolating speed traces, throttle modulation,
 
 Full-distance race trace visualizing position dynamics, pit-stop deltas, and safety-car neutralizations.
 
-![Race Position Tracker](abu_dhabi_2021_position_tracker.png)
+![Race Position Tracker](./abu_dhabi_2021_position_tracker.png)
 
 ---
 
